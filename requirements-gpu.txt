@@ -1,0 +1,10 @@
+vllm>=0.6.3
+transformers>=4.46
+datasets>=3.0
+accelerate>=1.0
+torch>=2.4
+numpy>=1.26
+scipy>=1.11
+sympy>=1.12
+math-verify>=0.5
+tqdm>=4.66

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Large ML artifacts & cached data
+data/*.pt
+data/*.pth
+data/*.npz
+data/*.npy
+data/*.jsonl
+data/*.parquet
+data/*.csv
+*.bin
+*.safetensors
+checkpoints/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
